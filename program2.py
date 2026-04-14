@@ -1,7 +1,7 @@
 text = input("Enter a string: ")
 
 if text == text[::-1]:
-    print("Palindrome")
+    print(" This is Palindrome string ")
 else:
-    print("Not Palindrome")
+    print("This Not Palindrome string ")
 
